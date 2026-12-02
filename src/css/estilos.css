@@ -1,0 +1,491 @@
+:root {
+    --verde: #1f9d6b;
+    --verde-oscuro: #167a53;
+    --gris-fondo: #f4f6f5;
+    --gris-borde: #dfe4e2;
+    --texto: #222;
+    --rojo: #c0392b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background: var(--gris-fondo);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--verde-oscuro);
+}
+
+/* ----- cabecera y menu ----- */
+.cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 24px;
+    background: #fff;
+    border-bottom: 1px solid var(--gris-borde);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--texto);
+}
+
+.logo span {
+    color: var(--verde);
+}
+
+strong {
+    color: var(--verde);
+}
+
+.cabecera nav {
+    display: flex;
+    gap: 18px;
+}
+
+.cabecera nav a {
+    text-decoration: none;
+    color: var(--texto);
+    padding: 4px 0;
+}
+
+.cabecera nav a.activo {
+    color: var(--verde);
+    border-bottom: 2px solid var(--verde);
+}
+
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.saludo {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* ----- contenedor principal ----- */
+.contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* ----- botones ----- */
+.boton,
+.boton-peq {
+    display: inline-block;
+    background: var(--verde);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.boton:hover,
+.boton-peq:hover {
+    background: var(--verde-oscuro);
+}
+
+.boton-peq {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+}
+
+.boton.secundario {
+    background: #fff;
+    color: var(--verde-oscuro);
+    border: 1px solid var(--verde);
+}
+
+.peligro {
+    background: var(--rojo);
+}
+
+.peligro:hover {
+    background: #962d22;
+}
+
+/* ----- portada del inicio ----- */
+.portada {
+    text-align: center;
+    background: #fff;
+    border-radius: 10px;
+    padding: 40px 20px;
+    margin-bottom: 32px;
+}
+
+.portada h1 {
+    font-size: 3rem;
+    margin: 0 0 10px;
+}
+
+.portada h1 span {
+    color: var(--verde);
+}
+
+.portada p {
+    max-width: 650px;
+    margin: 0 auto 20px;
+}
+
+.portada-botones {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.total {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.total div {
+    display: flex;
+    flex-direction: column;
+}
+
+.total strong {
+    font-size: 1.8rem;
+}
+
+.total span {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.subtitulo {
+    color: #666;
+    margin-top: -8px;
+}
+
+/* ----- tarjetas ----- */
+.tarjeta {
+    background: #fff;
+    border: 1px solid var(--gris-borde);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-img.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #bfe8d6, #7cc7a8);
+    color: #fff;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.tarjeta-cuerpo {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.tarjeta h3 {
+    margin: 8px 0 2px;
+    font-size: 1.05rem;
+}
+
+.beneficiario {
+    color: #666;
+    margin: 0 0 6px;
+    font-size: 0.9rem;
+}
+
+.resumen {
+    font-size: 0.9rem;
+    flex: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: #e3f4ec;
+    color: var(--verde-oscuro);
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.etiqueta.pais {
+    background: #eef0f6;
+    color: #444;
+}
+
+/* ----- barra de progreso ----- */
+.barra {
+    background: #e6eae8;
+    border-radius: 6px;
+    height: 10px;
+    overflow: hidden;
+}
+
+.barra-relleno {
+    background: var(--verde);
+    height: 100%;
+}
+
+.progreso {
+    font-size: 0.85rem;
+    margin: 6px 0 12px;
+}
+
+/* ----- carrusel (5 tarjetas visibles a la vez) ----- */
+.carrusel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.carrusel-pista {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    flex: 1;
+    padding: 4px;
+    scrollbar-width: none;
+}
+
+.carrusel-pista::-webkit-scrollbar {
+    display: none;
+}
+
+.carrusel-pista .tarjeta {
+    flex: 0 0 calc((100% - 64px) / 5);
+    scroll-snap-align: start;
+}
+
+.flecha {
+    border: 1px solid var(--gris-borde);
+    background: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.6rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.flecha:hover {
+    background: var(--verde);
+    color: #fff;
+}
+
+/* ----- pagina de listado: aside + matriz de tarjetas ----- */
+.layout-listado {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.filtros {
+    background: #fff;
+    border: 1px solid var(--gris-borde);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.filtros label {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.filtros input,
+.filtros select {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.enlace-limpiar {
+    margin-left: 10px;
+    font-size: 0.9rem;
+}
+
+/* ----- formularios ----- */
+.formulario {
+    max-width: 400px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid var(--gris-borde);
+}
+
+.formulario.ancho {
+    max-width: 650px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 14px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 4px;
+    border: 1px solid #c8cfcc;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.error {
+    background: #fdecea;
+    color: var(--rojo);
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.exito {
+    background: #e3f4ec;
+    color: var(--verde-oscuro);
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.aviso {
+    background: #fff8e1;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* ----- cajas de texto y detalle de campaña ----- */
+.caja {
+    background: #fff;
+    border: 1px solid var(--gris-borde);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+}
+
+.detalle {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.detalle-img {
+    width: 100%;
+    max-height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.lista-donaciones {
+    padding-left: 18px;
+    font-size: 0.9rem;
+}
+
+/* ----- tabla de "mis campañas" ----- */
+.tabla-scroll {
+    overflow-x: auto;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.tabla th,
+.tabla td {
+    padding: 10px;
+    border-bottom: 1px solid var(--gris-borde);
+    text-align: left;
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.acciones form {
+    margin: 0;
+}
+
+/* ----- pie de pagina ----- */
+.pie {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--gris-borde);
+    background: #fff;
+}
+
+/* ----- adaptacion a pantallas pequenas ----- */
+@media (max-width: 1000px) {
+    .rejilla {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carrusel-pista .tarjeta {
+        flex: 0 0 calc((100% - 16px) / 2);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .layout-listado,
+    .detalle {
+        grid-template-columns: 1fr;
+    }
+
+    .rejilla {
+        grid-template-columns: 1fr;
+    }
+
+    .carrusel-pista .tarjeta {
+        flex: 0 0 85%;
+    }
+
+}
