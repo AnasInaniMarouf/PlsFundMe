@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 proteger();
 
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {

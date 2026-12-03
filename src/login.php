@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 
 $error = '';
 
@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 }
 
 $titulo = 'Iniciar sesión';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <div class="formulario">
     <h1>Iniciar sesión</h1>
@@ -34,4 +34,4 @@ include 'includes/header.php';
     </form>
     <p>¿No tienes cuenta? <a href="registro.php">Regístrate</a></p>
 </div>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

@@ -1,8 +1,8 @@
 <?php
 //sobre-nosotros.php : pagina informativa (publica)
-require 'includes/config.php';
+require 'repetitivo/config.php';
 $titulo = 'Sobre nosotros';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <h1>Sobre nosotros</h1>
 
@@ -27,4 +27,4 @@ include 'includes/header.php';
     <h2>Contacto</h2>
     <p><a target="_blank" href="https://www.linkedin.com/in/anas-im/">Linkedin</a> · <a target="_blank" href="https://github.com/AnasInMa">GitHub</a> · <a target="_blank" href="mailto:inanimarouf@gmail.com">inanimarouf@gmail.com</a></p>
 </section>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

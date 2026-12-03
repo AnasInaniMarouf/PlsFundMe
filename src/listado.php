@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 
 //leemos lo que llega por la URL
 $tipo = ($_GET['tipo'] ?? '') == 'empresa' ? 'empresa' : 'persona';
@@ -46,7 +46,7 @@ $stmt->execute([':tipo' => $tipo]);
 $paises = $stmt->fetchAll(PDO::FETCH_COLUMN);
 
 $titulo = $tipo == 'persona' ? 'Donar a personas' : 'Donar a empresas';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <h1><?= e($titulo) ?></h1>
 
@@ -101,4 +101,4 @@ include 'includes/header.php';
         <?php foreach ($campañas as $c) { tarjeta($c); } ?>
     </section>
 </div>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

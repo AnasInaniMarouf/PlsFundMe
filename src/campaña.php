@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 
 //buscamos la campaña por su id (llega por la URL: campaña.php?id=3)
 $id = (int)($_GET['id'] ?? 0);
@@ -50,7 +50,7 @@ $ultimas = $stmt->fetchAll();
 
 $pct = porcentaje($c['recaudado'], $c['meta']);
 $titulo = $c['titulo'];
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <div class="detalle">
     <div>
@@ -91,4 +91,4 @@ include 'includes/header.php';
         </ul>
     </aside>
 </div>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

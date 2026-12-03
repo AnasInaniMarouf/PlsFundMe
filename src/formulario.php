@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 proteger();
 
 $id = (int)($_GET['id'] ?? $_POST['id'] ?? 0);
@@ -58,7 +58,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 }
 
 $titulo = $id ? 'Editar campaña' : 'Crear campaña';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <h1><?= e($titulo) ?></h1>
 
@@ -109,4 +109,4 @@ include 'includes/header.php';
     <button class="boton" type="submit"><?= $id ? 'Guardar cambios' : 'Crear campaña' ?></button>
     <a class="enlace-limpiar" href="mis-campañas.php">Cancelar</a>
 </form>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

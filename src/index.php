@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 
 //total donado en toda la web y numero de campañas
 $total = $pdo->query('SELECT COALESCE(SUM(cantidad), 0) FROM donaciones')->fetchColumn();
@@ -19,7 +19,7 @@ $destacadas = $pdo->query(
 )->fetchAll();
 
 $titulo = 'Inicio';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <section class="portada">
     <h1>pls<span>fundme</span></h1>
@@ -51,4 +51,4 @@ include 'includes/header.php';
         </div>
     <?php endif; ?>
 </section>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>

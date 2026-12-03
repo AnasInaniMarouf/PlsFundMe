@@ -1,4 +1,4 @@
-# plsfundme (versión simple)
+# plsfundme
 
 Web de donaciones (tipo GoFundMe): se puede donar a personas o a empresas y crear tus propias campañas.
 **PHP puro + MariaDB + phpMyAdmin**, todo con Docker.

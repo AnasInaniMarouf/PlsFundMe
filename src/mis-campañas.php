@@ -1,6 +1,6 @@
 <?php
 
-require 'includes/config.php';
+require 'repetitivo/config.php';
 proteger();   //sin sesion, redirige al login
 
 //solo las campañas del usuario que ha iniciado sesion
@@ -16,7 +16,7 @@ $stmt->execute([':u' => $_SESSION['usuario_id']]);
 $campañas = $stmt->fetchAll();
 
 $titulo = 'Mis campañas';
-include 'includes/header.php';
+include 'repetitivo/header.php';
 ?>
 <h1>Mis campañas</h1>
 <p><a class="boton" href="formulario.php">+ Nueva campaña</a></p>
@@ -50,4 +50,4 @@ include 'includes/header.php';
     </table>
     </div>
 <?php endif; ?>
-<?php include 'includes/footer.php'; ?>
+<?php include 'repetitivo/footer.php'; ?>
