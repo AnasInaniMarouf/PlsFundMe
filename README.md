@@ -8,7 +8,7 @@ Solo **Docker Desktop**.
 
 ## Cómo arrancarlo
 ```bash
-docker-compose up -d --build
+docker compose up -d --build
 ```
 Espera unos segundos (la primera vez MariaDB tarda un poco) y abre:
 
@@ -17,8 +17,8 @@ Espera unos segundos (la primera vez MariaDB tarda un poco) y abre:
 | Web | http://localhost:8080 |
 | phpMyAdmin | http://localhost:8081 |
 
-Para parar: `docker-compose down` (los datos se conservan).
-Para empezar de cero (borra datos): `docker-compose down -v`
+Para parar: `docker compose down` (los datos se conservan).
+Para empezar de cero (borra datos): `docker compose down -v`
 
 ## Credenciales de prueba
 
@@ -33,5 +33,5 @@ Para empezar de cero (borra datos): `docker-compose down -v`
 
 | Usuario | Contraseña |
 |---|---|
-| usuario | usuario |
 | root | root |
+| usuario | usuario |
